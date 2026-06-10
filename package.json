@@ -5,8 +5,10 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "dev:bun": "bun --watch index.js",
+    "test": "node --check index.js && node --check app.js && node --check config/db.js && node --check config/jwt.js && node --check middleware/validation.js && node --check module/car/car.route.js && node --check module/car/car.controller.js && node --check module/car/car.service.js && node --check module/booking/booking.route.js && node --check module/booking/booking.controller.js && node --check module/booking/booking.service.js"
   },
   "keywords": [],
   "author": "",
